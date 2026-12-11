@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f4f5f7; color: #222; }
+.container { max-width: 900px; margin: 84px auto; padding: 0 50px; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #1f2937; color: #fff; }
+.navbar a { color: #fff; text-decoration: none; }
+.brand { font-weight: bold; font-size: 18px; }
+.nav-right { display: flex; gap: 16px; align-items: center; }
+
+.card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.form { display: flex; flex-direction: column; gap: 12px; max-width: 520px; }
+.form label, label.inline { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+label.inline { flex-direction: row; align-items: center; gap: 6px; }
+input, textarea, select { padding: 8px; border: 1px solid #c4c9d0; border-radius: 4px; font: inherit; }
+
+button { padding: 8px 14px; border: 0; border-radius: 4px; background: #2563eb; color: #fff; cursor: pointer; font: inherit; }
+button.secondary { background: #e5e7eb; color: #222; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+
+.row { display: flex; gap: 12px; align-items: center; }
+.space-between { justify-content: space-between; }
+.pager { justify-content: center; margin-top: 16px; }
+
+.error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 4px; margin-bottom: 8px; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
+th { background: #f9fafb; }
+
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.badge-Open { background: #2563eb; }
+.badge-InProgress { background: #d97706; }
+.badge-Closed { background: #6b7280; }
+
+.description { white-space: pre-wrap; }
+.meta { color: #6b7280; font-size: 13px; }
+.admin-box { margin-top: 24px; padding-top: 12px; border-top: 1px solid #eee; }

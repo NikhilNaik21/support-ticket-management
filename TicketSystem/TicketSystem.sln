@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37930.15
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketSystem", "TicketSystem\TicketSystem.csproj", "{856CB474-38BA-4EDE-A74F-2A0D36AF0ECF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketSystem.Tests", "TicketSystem.Tests\TicketSystem.Tests.csproj", "{F49738F5-0DF1-4718-8D2D-DEA6F360FD07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{856CB474-38BA-4EDE-A74F-2A0D36AF0ECF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{856CB474-38BA-4EDE-A74F-2A0D36AF0ECF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{856CB474-38BA-4EDE-A74F-2A0D36AF0ECF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{856CB474-38BA-4EDE-A74F-2A0D36AF0ECF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F49738F5-0DF1-4718-8D2D-DEA6F360FD07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F49738F5-0DF1-4718-8D2D-DEA6F360FD07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F49738F5-0DF1-4718-8D2D-DEA6F360FD07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F49738F5-0DF1-4718-8D2D-DEA6F360FD07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80DEB761-37D9-45B0-9A00-1CCD5700DFEA}
+	EndGlobalSection
+EndGlobal
