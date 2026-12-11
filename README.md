@@ -68,8 +68,6 @@ dotnet user-secrets list
 
 Check what is stored with `dotnet user-secrets list`.
 
-```
-
 
 ## 2. Run the backend
 
@@ -194,7 +192,7 @@ Layered architecture: **Controllers → Services → EF Core (`AppDbContext`) �
 | `AppDbContext` | Scoped (default of `AddDbContext`) | One context per request, and it is not thread-safe |
 | `AuthService`, `TicketService` | Scoped | They use the scoped `AppDbContext`, so they cannot live longer than a request |
 | `TokenService` | Singleton | Stateless: it only reads the JWT settings, so it is safe to share |
-| Middleware | Created once by the pipeline 
+| Middleware | Created once by the pipeline |
 
 ## Frontend notes
 
