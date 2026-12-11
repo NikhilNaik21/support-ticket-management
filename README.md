@@ -10,8 +10,8 @@ Users raise support tickets, administrators manage them.
 SupportTicketManagement/
 ├── TicketSystem/
 │   ├── TicketSystem/            # API project
-│   │   ├── Controllers/         # HTTP only: Auth, Users, Tickets
-│   │   ├── Interfaces/          # IAuthService, IUserService, ITicketService, ITokenService
+│   │   ├── Controllers/         # HTTP only: Auth, Tickets
+│   │   ├── Interfaces/          # IAuthService, ITicketService, ITokenService
 │   │   ├── Services/            # business rules 
 │   │   ├── Middleware/          # exception handling + request logging
 │   │   ├── Data/                # AppDbContext + DbSeeder (migrate + seed admin)
