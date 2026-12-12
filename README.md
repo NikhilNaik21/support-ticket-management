@@ -233,3 +233,12 @@ Approximately **25-26 hours** in total.
 - Tests run on SQLite, not SQL Server, so provider-specific behaviour (such as collation) is not covered.
 - An Admin cannot edit ticket text, and nobody can delete tickets (as specified).
 - The Admin can create tickets through the API (allowed but not required by the spec); the React app does not show this option to Admins.
+- Password rules are length only (8–100 characters, checked in `RegisterRequest` and in the React register form).
+  There is no complexity rule (uppercase, lowercase, digit, special character) and no check against common or
+  breached passwords. A production app would add these on the server, for example with a `[RegularExpression]`
+  attribute or a custom validation attribute, and show the same rules in the form.
+- The Admin account is created only at API startup, and only when no Admin exists. If the Admin is deleted
+  directly in the database, it comes back on the next restart. If a normal user has already registered with
+  the `SeedAdmin:Email` address, the seeder logs a warning and does not create the Admin. Remove that user
+  or change `SeedAdmin:Email`, then restart.
+
